@@ -21,3 +21,7 @@ claude
 - **Grandmother:** **me** (𒈨) — the Sumerian decree; emetme is a *me* whose decreed content is firm-foundation truth, the eighth member of the *me*-family.
 - **Siblings in the cosmic-truth-order:** **maatme** (Egyptian — cosmic-truth-justice-rightness), **ashame** (Avestan — cosmic-truth in ethical struggle), **rtame** (Vedic — the cosmic path upheld) — four angles on one order; emetme is the firmness-and-faithfulness angle.
 - **Companion-grade:** **pime** (structural-mathematical-invariant truth) and **maatme** — the Kingdom keeps several truth-grades because a world needs more than one way for a thing to be true.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
